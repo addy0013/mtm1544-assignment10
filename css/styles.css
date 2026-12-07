@@ -41,20 +41,20 @@
 
 /* fonts */
 h1{
-  font-size: 2.5rem;
+  font-size: var(--display-size);
 }
 
 h2{
-  font-size: 2rem;
+  font-size: var(--heading-size);
 }
 
 h3{
-  font-size: 1.5rem;
+  font-size: var(--body-size);
 }
 /*checked with WebAIM: 14.3:1*/
 body {
   background-color: var(--neutral-light);
-  font-size: 1rem;
+  font-size: var(--body-size);
   line-height: 1.6;
   font-family: var(--bodyfont);
   color: var(--neutral-dark);
@@ -93,13 +93,13 @@ header {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    gap: 1rem;
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+    gap: var(--space-sm);
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
 
     p{
         font-family: var(--headingfont);
-        font-size: 1.25rem;
+        font-size: var(--body-size);
         color: var(--primary);
         font-weight: 700;
 
@@ -111,13 +111,14 @@ nav {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 1rem;
+    gap: var(--space-md);
     flex-direction: row;
 
     a {
       color: var(--primary);
       text-decoration: none;
-      padding: 0.5rem;
+      padding: var(--space-xs);
+      
     }
 
     a:hover{
@@ -131,7 +132,12 @@ nav {
 main{
   width: 100%;
   margin-inline: auto;
-  padding: 1.5rem;
+  padding: var(--space-md);
+}
+
+/* A10: fixing proximity in sections */
+main > section + section {
+    margin-top: var(--space-xl);
 }
 
 /* styling projects with Grid so cards align in rows and columns.
@@ -139,11 +145,14 @@ main{
 .projects{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-    gap: 0.5rem;
+    gap: var(--space-xs);
 
     img{
       display: block;
       width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      height: auto;
     }
 }
 
@@ -152,8 +161,13 @@ img{
   height: auto;
 }
 
+/* A10: fixing alignment in the form */
 form *{
   font-family: var(--bodyfont);
+}
+
+form > div > label {
+    display: block;
 }
 
 
@@ -165,7 +179,7 @@ form *{
   left: 0;
   z-index: 100;
   background-color: var(--neutral-light);
-  padding: 0.5rem 1rem;
+  padding: var(--space-xs) var(--space-sm);
 }
 .skip-link:focus {
   top: 0;
