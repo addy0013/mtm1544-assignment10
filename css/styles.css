@@ -8,16 +8,34 @@
 
 /* creating color palette & typography */
 :root {
+  /* A10: reducing to 5 colors */
     --primary: oklch(35.866% 0.06107 238.218);
     --secondary: oklch(73.664% 0.10915 195.089);
     --accent-plum: oklch(54.234% 0.08222 332.84);
-    --accent-gold: oklch(80.592% 0.12197 82.772);
-    --background-pink: oklch(84% 0.073 338);
-    --background-aqua: oklch(84.1% 0.04557 205.198);
     --neutral-dark: oklch(26.862% 0.00003 271.152);
     --neutral-light: oklch(98.013% 0.00354 220.952);
+
     --headingfont: "Raleway", Arial, Helvetica, sans-serif;
     --bodyfont: "Inter", Arial, Helvetica, sans-serif;
+
+    /* A10: Three font sizes */
+    --display-size: 2.5rem;
+    --heading-size: 1.5rem;
+    --body-size: 1rem;
+
+    /* A10: Five spacing values */
+    /* Five spacing values */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    
+    
+
+    /* --accent-gold: oklch(80.592% 0.12197 82.772); */
+    /* --background-pink: oklch(84% 0.073 338);
+    --background-aqua: oklch(84.1% 0.04557 205.198); */
 }
 
 
