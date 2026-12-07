@@ -73,6 +73,11 @@ h1, h2, h3{
   color: var(--primary);
 }
 
+/* Using consistent spacing for headings and paragraphs */
+h1,h2, h3, p{
+    margin: 0 0 var(--space-sm);
+}
+
 a {
   color: var(--primary);
 }
@@ -102,6 +107,7 @@ header {
         font-size: var(--body-size);
         color: var(--primary);
         font-weight: 700;
+        margin: 0;
 
     }
 }
@@ -113,6 +119,7 @@ nav {
     justify-content: center;
     gap: var(--space-md);
     flex-direction: row;
+    margin: var(--space-md);
 
     a {
       color: var(--primary);
@@ -154,6 +161,9 @@ main > section + section {
       object-fit: cover;
       height: auto;
     }
+    h3{
+      margin-top: var(--space-sm);
+    }
 }
 
 img{
@@ -163,8 +173,10 @@ img{
 
 /* A10: fixing alignment in the form */
 form *{
-  font-family: var(--bodyfont);
+  font: inherit;
 }
+
+
 
 form > div > label {
     display: block;
