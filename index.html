@@ -9,21 +9,31 @@
     <!-- Canonical Links Explanation:
     Canonical links tell search engines which URL is the official version when the same content is available at multiple addresses. This helps prevent ranking signals from being split across duplicate URLs.
     -->
+<!DOCTYPE html>
+<html lang="en">
 
-    <link rel="canonical" href="https://addy0013.github.io/addy0013-a8/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naa’s Design Portfolio | Designing for Impact</title>
+  <meta name="description"
+    content="Explore a multidisciplinary design portfolio featuring graphic design, brand identity, and digital experiences made to connect with people and create impact.">
 
-    <link rel="stylesheet" href="css/styles.css">
 
-    <!-- including og metatags -->
-     <meta property="og:title" content="Naa’s Design Portfolio | Designing for Impact">
-     <meta property="og:description" content="Explore a multidisciplinary design portfolio featuring graphic design, brand identity, and digital experiences made to connect with people and create impact.">
-     <meta property="og:image" content="https://addy0013.github.io/addy0013-a8/images/portfolio-preview.jpg">
-     <meta property="og:url" content="https://addy0013.github.io/addy0013-a9/">
-     <meta property="og:type" content="website">
 
-     <!-- adding structured data -->
-      <!-- I chose CollectionPage because the homepage introduces my portfolio and groups my design projects for visitors to explore -->
-      <script type="application/ld+json">
+  <link rel="canonical" href="https://addy0013.github.io/addy0013-a8/">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+
+  <meta property="og:title" content="Naa’s Design Portfolio | Designing for Impact">
+  <meta property="og:description"
+    content="Explore a multidisciplinary design portfolio featuring graphic design, brand identity, and digital experiences made to connect with people and create impact.">
+  <meta property="og:image" content="https://addy0013.github.io/addy0013-a8/images/portfolio-preview.jpg">
+  <meta property="og:url" content="https://addy0013.github.io/addy0013-a9/">
+  <meta property="og:type" content="website">
+
+  <script type="application/ld+json">
         {
           "@context": "https://schema.org",
            "@type": "CollectionPage",
@@ -36,18 +46,15 @@
 </head>
 
 <body>
-  <!-- adding skip link  -->
   <a href="#main" class="skip-link">Skip to main content</a>
 
+
+  <!-- ===== Site header and navigation ===== -->
   <header>
     <p>Designing for Impact</p>
     <nav>
-      <!-- including visually hidden heading for navigation -->
       <h2 class="visually-hidden">Main navigation</h2>
 
-      <!-- Orphan Page Check -->
-       <!-- I followed the links from the homepage and confirmed that all five pages are reachable with no orphan pages. -->
-      
       <a href="index.html">Home</a>
       <a href="about.html">About Me</a>
       <a href="projects.html">Projects</a>
@@ -57,40 +64,35 @@
   </header>
 
   <main id="main">
-    <!-- creating hero section -->
+    <!-- ===== Hero: portfolio introduction ===== -->
     <section>
-      <!-- <h1>Here to Create Designs That Leave A Lasting Impact...</h1> -->
-      <!-- chainging h1 to match correct heading structure and state topic plainly -->
       <h1>Naa’s Multidisciplinary Design Portfolio</h1>
       <p class="hero-tagline"> Here to Create Designs That Leave A Lasting Impact...</p>
-      <p>Welcome to my world of impact. Explore my work across visual storytelling, digital experiences, and all things design.</p>
+      <p>Welcome to my world of impact. Explore my work across visual storytelling, digital experiences, and all things
+        design.</p>
 
       <a href="projects.html">View My Projects</a>
     </section>
 
-     <section>
+    <section>
+      <!-- ===== Featured project case studies ===== -->
       <h2>Projects</h2>
 
       <div class="projects">
         <article>
-          <!-- decorative image so empty alt text -->
           <img src="images/gradient-blob.jpg" alt="" width="200" height="200">
           <h3>Turbo Strength</h3>
           <p>Website redesign and brand refresh for a kayak paddle brand.</p>
-          <!-- will likely give these links a diff style / id -->
           <a href="turbo-strength.html">View the Turbo Strength case study</a>
         </article>
 
-        <!-- decorative image so empty alt text -->
         <article>
           <img src="images/gradient-loop.jpg" alt="" width="200" height="200">
           <h3>Aristopaws</h3>
           <p>Brand identity and website design for a luxury pet shop.</p>
           <a href="aristopaws.html">View the Aristopaws case study</a>
-
         </article>
 
-        <!-- decorative image so empty alt text -->
         <article>
           <img src="images/pastel-gradient.jpg" alt="" width="200" height="200">
           <h3>The Animal Haven Initiative</h3>
@@ -99,97 +101,71 @@
 
         </article>
       </div>
-
-
-      <!-- link-vs-button activation difference:
-        A link navigates the user to another location, and is activated with the enter key. 
-        A button performs an action and is activated with the enter or space key.
-      -->
     </section>
 
     <section>
+      <!-- ===== Creative experiments ===== -->
       <h2>Explore</h2>
-      <p><!-- Experiments, ideas and interaction concepts. --></p>
+      <p>A space for creative experiments, visual ideas, and work beyond my featured projects.</p>
       <a href="explore.html">Explore My Ideas</a>
     </section>
 
     <section>
+      <!-- ===== Contact form and connection information ===== -->
       <h2>Contact Me</h2>
       <p>Let’s connect. I’d love to bring your ideas to life.</p>
 
-      <!-- creating contact form -->
-       
-      <!-- explaing POST over GET -->
-      <!-- POST is used because a contact form collects personal information
-     and submits data rather than retrieving information.
-     Unlike GET, POST sends the form data in the request body instead
-     of displaying it in the URL.-->
       <form action="result.html" method="POST">
 
-      <!-- explaining why labels over placeholder -->
-      <!-- Every form control needs a connected label for accessibility.
-     Labels help screen readers identify fields and allow users
-     to click the label to focus the input. Placeholders are only
-     hints and cannot replace labels because they disappear when
-     users start typing. -->
-
-      <div>
-        <!-- getting full name -->
-          <label for = "name">Name </label>
+        <div>
+          <label for="name">Name </label>
           <input type="text" id="name" name="fullname" required placeholder="Your full name...">
-      </div>
+        </div>
 
-      <div>
-        <!-- getting email -->
-         <label for="email">Email address</label>
+        <div>
+          <label for="email">Email address</label>
           <input type="email" id="email" name="email" required placeholder="Your email address..." autocomplete="email">
-      </div>
+        </div>
 
-               
-     <div>
-      <!-- drop down for Subject-->
-        <label for="sbj">Subject</label>
-        <select name="subject" id="sbj">
+
+        <div>
+          <label for="sbj">Subject</label>
+          <select name="subject" id="sbj">
             <option value="" selected disabled>Select a subject</option>
             <option value="general">General Inquiry</option>
             <option value="collab">Design Collaboration</option>
             <option value="experiment">Creative Experiments</option>
             <option value="feedback">Portfolio Feedback</option>
             <option value="other">Other</option>
-        </select>
-     </div>
+          </select>
+        </div>
 
 
-     <div>
-      <!-- message  -->
-        <label for="msg">Message</label>
-        <textarea name="message" id="msg" required></textarea>
-     </div>
+        <div>
+          <label for="msg">Message</label>
+          <textarea name="message" id="msg" required></textarea>
+        </div>
 
-      <div>
-        <!-- preferred contact method -->
-        <fieldset>
+        <div>
+          <fieldset>
             <legend>How would you like me to reach you?</legend>
-            
+
             <input type="radio" id="contact-email" name="contact-method" value="email">
             <label for="contact-email">Email</label>
 
             <input type="radio" id="contact-num" name="contact-method" value="phone">
             <label for="contact-num">Phone Number</label>
-            
+
             <input type="radio" id="contact-none" name="contact-method" value="none">
             <label for="contact-none">No Preference</label>
-        </fieldset>
-     </div>
+          </fieldset>
+        </div>
 
-        <!-- Submit Button -->
-      <div>
-        <button type = "submit">Submit</button>
-      </div>
+        <div>
+          <button type="submit">Submit</button>
+        </div>
       </form>
 
-
-      <!-- Data Table -->
       <h3>Ways to Connect</h3>
       <table>
         <caption>Find Me Across These Platforms</caption>
@@ -220,7 +196,7 @@
             <td>Creative work and updates</td>
           </tr>
 
-    
+
         </tbody>
 
         <tfoot>
@@ -230,11 +206,12 @@
         </tfoot>
 
       </table>
-       <p><!-- Social Media Icons --></p>
+      <p><!-- Social Media Icons --></p>
     </section>
 
   </main>
 
+  <!-- ===== Site footer ===== -->
   <footer>
 
     <p>2026 Designing for Impact. All rights reserved.</p>
